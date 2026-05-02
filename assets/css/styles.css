@@ -1,0 +1,15 @@
+:root {
+  --primary: #1F3A5F;      /* Steadyhand Blue */
+  --secondary: #5C6770;    /* Steel Gray */
+  --accent: #C9A66B;       /* Warm Craft Tan */
+  --bg: #FFFFFF;
+  --bg-soft: #F5F6F7;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: 'Montserrat', sans-serif;
+}
